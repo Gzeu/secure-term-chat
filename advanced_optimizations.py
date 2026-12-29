@@ -146,14 +146,14 @@ class AdaptiveCompressor:
         import zlib
         try:
             return zlib.compress(data, level=self.compression_level)
-        except:
+        except Exception:
             return data
     
     def decompress(self, data):
         import zlib
         try:
             return zlib.decompress(data)
-        except:
+        except Exception:
             return data
 
 # Performance optimizer to manage all optimizations

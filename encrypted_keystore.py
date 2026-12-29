@@ -502,7 +502,7 @@ def verify_keystore_password(keystore_dir: Path, password: str) -> bool:
         
         keystore = EncryptedKeystore(keystore_path, password)
         return keystore.master_key is not None
-    except:
+    except Exception:
         return False
 
 # Main usage example
