@@ -2,7 +2,7 @@
 cryptography>=41.0.0
 
 # Terminal UI
-textual>=0.41.0
+textual>=8.2.8
 
 # Networking
 websockets>=12.0
