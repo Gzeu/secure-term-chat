@@ -1,5 +1,5 @@
 # Core crypto
-cryptography>=41.0.0
+cryptography>=51.0.1
 
 # Terminal UI
 textual>=0.41.0
